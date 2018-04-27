@@ -1,4 +1,2 @@
-
-# **_**GIT**_**
-  * 1、Git recipes in Chinese by Zhongyi Tong. 高质量的Git中文教程. 
-  [https://github.com/geeeeeeeeek/git-recipes](https://github.com/geeeeeeeeek/git-recipes)
+                                             # 收集各资料链接（仅自己觉得不错的）
+## 第一章 Git and github
